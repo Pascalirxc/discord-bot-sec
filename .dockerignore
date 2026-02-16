@@ -1,0 +1,8 @@
+# -----------------------------
+#  Verzeichnisse / Dateien, die nicht ins Image kopiert werden sollen
+# -----------------------------
+node_modules/
+npm-debug.log
+Dockerfile
+docker-compose.yml
+.env
